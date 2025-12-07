@@ -1,16 +1,79 @@
-# React + Vite
+A responsive e-commerce frontend built using React, Vite, Redux Toolkit, React Router, and modern UI/UX design patterns.
+This project includes product listing, product details, cart management, checkout flow, state persistence, lazy loading, and clean responsive design.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
+Features:
+1. Product Listing Page
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Fetches data from DummyJSON API
 
-## React Compiler
+Displays products in a responsive grid
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Search functionality using Redux state
 
-## Expanding the ESLint configuration
+Lazy-loaded images for performance
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+2 Product Detail Page
+
+Shows full details of a selected product
+
+Includes brand, category, description, pricing
+
+“Add to Cart” button with Redux integration
+
+Error handling & loading states
+
+3 Shopping Cart
+
+Add, remove, or update product quantity
+
+Quantity cannot go below 1
+
+Shows price summary and total amount
+
+Fully managed by Redux Toolkit
+
+4 Checkout Page
+
+Simple responsive checkout form
+
+Shows order summary
+
+On submission:
+
+shows order confirmation
+
+clears cart
+
+redirects to home
+
+5 Routing (React Router v6)
+
+/ – Product list
+
+/products/:id – Product details
+
+/cart – Cart page
+
+/checkout – Checkout
+
+404 Not Found page with route error details
+
+6 Performance Features
+
+Code splitting using React.lazy + Suspense
+
+Image lazy-loading
+
+Lightweight, optimized Vite setup
+
+7 Beautiful UI + Responsive Design
+
+Flipkart-inspired UI
+
+Premium footer
+
+Modern buttons, product cards, and layout
+
+
+
