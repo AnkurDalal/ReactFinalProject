@@ -655,9 +655,5 @@ a {
   .footer-content {
     grid-template-columns: 1fr;
   }
-  .simple-footer {
-    text-align: left;
-    padding-left: 1rem;
-  }
-}
+
 
