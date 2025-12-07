@@ -192,8 +192,7 @@ a {
   font-size: 0.9rem;
   padding: 0.45rem 0.95rem;
   border-radius: 2px;
-  transition: background 0.15s ease, transform 0.1s ease,
-    box-shadow 0.15s ease;
+  transition: background 0.15s ease, transform 0.1s ease, box-shadow 0.15s ease;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -656,4 +655,8 @@ a {
     grid-template-columns: 1fr;
   }
 
-
+  .simple-footer {
+    text-align: left;
+    padding-left: 1rem;
+  }
+}
